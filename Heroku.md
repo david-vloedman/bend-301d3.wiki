@@ -1,4 +1,4 @@
-#Heroku!
+# Heroku!
 
 Heroku is a service that allows you to deploy your software to the cloud!
 
@@ -13,11 +13,11 @@ I designated a local repository as a Heroku deployment, pushed the project up to
 
 It's a pretty awesome service.
 ## Hip hip,
-#Heroku!
+# Heroku!
 
 ## Hip hip,
-#Heroku!
+# Heroku!
 
 ## Hip hip,
-#Heroku!
+# Heroku!
 
